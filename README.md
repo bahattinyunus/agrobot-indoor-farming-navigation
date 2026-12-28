@@ -1,4 +1,8 @@
 # auto_navi_expo
+
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
                                                                                                               
 In this project, we build an autonomous terrestrial rover which can take care of indoor farming from plantation till before
 harvesting under ROS platform. We did 2D SLAM(gmapping) with Kinect Laser scan and Odom frame obtained from wheel encoder
